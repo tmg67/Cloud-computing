@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f8f9fa" />
+  <rect x="120" y="120" width="960" height="560" rx="40" fill="#dee2e6" />
+  <path d="M200 220h800v100H200z" fill="#adb5bd" />
+  <path d="M200 360h640v70H200z" fill="#ced4da" />
+  <path d="M200 460h360v70H200z" fill="#ced4da" />
+  <text x="600" y="740" font-family="Arial, sans-serif" font-size="48" fill="#6c757d" text-anchor="middle">Project 1</text>
+</svg>
